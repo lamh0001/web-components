@@ -2,24 +2,31 @@
 
 :root {
 /* This is for consistent colours */
-    --color-background: #f2f6fa;
-    --color-surface: #ffffff;
-    --color-card: #f2f6fa;
-    --color-text: #1c2a3a;
-    --color-link: #155a92;
-    --color-header: #1c2a3a;
-    --color-header-text: #ffffff;
-    --color-nav-hover: #155a92;
-    --color-button: #155a92;
-    --color-button-hover: #123f69;
-    --color-button-text: #ffffff;
-    --color-border: #667788;
-    --color-card-border: #d1dce6;
-    --color-table-heading: #e8f2fa;
-    --color-focus: #ad3b00;
-    --color-nav-focus: #ffffff;
-    --color-featured: #e8f2fa;
-    --color-featured-border: #155a92;
+
+/* I chose these 5 main colors*/
+
+--color-background: #f2f6fa;
+--color-surface: #ffffff;
+--color-text: #1c2a3a;
+--color-link: #155a92;
+--color-border: #d1dce6;
+
+/* For the other elements I'll reuse the main colours */
+
+--color-card: var(--color-background);
+--color-header: var(--color-text);
+--color-header-text: var(--color-surface);
+--color-nav-hover: var(--color-link);
+--color-button: var(--color-link);
+--color-button-hover: var(--color-text);
+--color-button-text: var(--color-surface);
+--color-card-border: var(--color-border);
+--color-table-heading: var(--color-background);
+--color-focus: var(--color-link);
+--color-nav-focus: var(--color-surface);
+--color-featured: var(--color-surface);
+--color-featured-border: var(--color-link);
+
 
 /* This is for consistent Spacing */
     --space-xs: 0.25rem;
@@ -31,8 +38,8 @@
 /* This is for consistent Typography */
     --font-body: Arial, Helvetica, sans-serif;
     --font-small: 1rem;
-    --font-medium: 1.25rem;
-    --font-large: 1.6rem;
+    --font-medium: 1rem;
+    --font-large: 1.5rem;
     --font-heading: 2rem;
 
 /* This is for consistent Borders */
@@ -167,6 +174,15 @@ article {
     --card-border: var(--color-featured-border);
 }
 
+/* Proximity fix: This will improve the spacing between content */
+
+article h3 {
+    margin-bottom: var(--space-sm);
+}
+
+article p {
+    margin-bottom: var(--space-md);
+}
 
 
 img {
@@ -177,6 +193,13 @@ img {
     margin-bottom: var(--space-md);
 }
 
+/* Alignment fix: This will make project images consistent across the website */
+
+article img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
 
 
 form div {
@@ -242,7 +265,7 @@ table {
 }
 
 caption {
-    font-size: 1.1rem;
+    font-size: var(--font-small);
     font-weight: bold;
     padding: var(--space-sm);
 }
@@ -336,6 +359,12 @@ article {
     margin-bottom: 0;
 }
 
+/* Hierarchy fix: This will make the welcome heading stand out more without changing the font size */
+
+.page-home main > section:first-child h2 {
+    font-size: var(--font-heading);
+}
+
 
 @media (min-width: 48rem) {
 
@@ -378,30 +407,22 @@ article {
     }
 }
 
-/* DARK THEME */
+/* Dark theme */
 
 @media (prefers-color-scheme: dark) {
-
     :root {
         --color-background: #101923;
         --color-surface: #192635;
-        --color-card: #223449;
         --color-text: #f3f6fa;
         --color-link: #9fd1ff;
-        --color-header: #0c1520;
-        --color-header-text: #f3f6fa;
-        --color-nav-hover: #285f96;
-        --color-button: #285f96;
-        --color-button-hover: #1c4975;
-        --color-button-text: #ffffff;
         --color-border: #839bb0;
-        --color-card-border: #839bb0;
-        --color-table-heading: #283b50;
-        --color-focus: #ffba73;
-        --color-nav-focus: #ffffff;
 
-        --color-featured: #30435b;
-        --color-featured-border: #9fd1ff;
+        --color-header: var(--color-background);
+        --color-header-text: var(--color-text);
+        --color-nav-hover: var(--color-surface);
+        --color-button-hover: var(--color-border);
+        --color-button-text: var(--color-background);
+        --color-nav-focus: var(--color-text);
     }
 }
 
