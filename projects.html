@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Creative Projects | Brahim Design</title>
-    <meta name="description" content="Explore my creative projects in web design, photography, and graphic design.See the ideas, tools, and creative process behind each piece of work.">
+    <title>Creative Projects | Brahim Design</title>
+    <meta name="description" content="Explore my creative projects in web design, photography, and graphic design. See the ideas, tools, and creative process behind each piece of work.">
     <link rel="canonical" href="https://lamh0001.github.io/web-components/projects.html">
     <meta property="og:title" content="Creative Projects | Brahim Design">
     <meta property="og:description" content="Explore my design library, photography, and original logo projects from my personal creative portfolio.">
@@ -13,42 +13,45 @@
     <meta property="og:url" content="https://lamh0001.github.io/web-components/projects.html">
     <meta property="og:type" content="website">
     <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Creative Projects | Brahim Design",
+        "url": "https://lamh0001.github.io/web-components/projects.html",
+        "description": "A collection of web design, photography, and graphic design projects by Brahim Design.",
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Library Website Design"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Nature in Ottawa"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Brand Identity Design"
+                }
+            ]
+        }
+    }
+    </script>
 </head>
 
-<script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "Creative Projects | Brahim Design",
-    "url": "https://lamh0001.github.io/web-components/projects.html",
-    "description": "A collection of web design, photography, and graphic design projects by Brahim Design.",
-    "mainEntity": {
-        "@type": "ItemList",
-        "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Library Website Design"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Nature in Ottawa"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Brand Identity Design"
-            }
-        ]
-    }
-}
-</script>
+<body>
 
-<body> 
-   
-<a class="visually-hidden skip-link" href="#main">Skip to main content</a>
+    <a class="visually-hidden skip-link" href="#main">Skip to main content</a>
 
+    <!-- Header and Navigation -->
 
     <header>
         <h1>Creative Projects</h1>
@@ -57,17 +60,22 @@
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
+    <!-- Main Content -->
+
     <main id="main" tabindex="-1">
+
+        <!-- Selected Projects Section -->
 
         <section>
             <h2>Selected Projects</h2>
+
             <p>Here are some of the projects I've worked on during my Interactive Media Management studies.</p>
 
             <article>
@@ -90,87 +98,86 @@
                 <p>Original logo designs created by me.</p>
             </article>
 
+            <p>Do you want to learn more about my creative journey?
+                <a href="about.html">Read about my background and interests</a>.
+            </p>
 
-<!-- Ottawa Map Section -->
+            <p>Are you interested in working together?
+                <a href="contact.html">Contact me about a creative project</a>.
+            </p>
+        </section>
 
-<section>
-    <h2>Explore Ottawa</h2>
+        <!-- Ottawa Map Section -->
 
-    <p>Ottawa is the inspiration behind all my work. Explore the
-       city using the map below.</p>
+        <section>
+            <h2>Explore Ottawa</h2>
 
-    <div class="map-container">
-        <iframe
-            title="Interactive map of Ottawa, Ontario"
-            src="https://www.openstreetmap.org/export/embed.html?bbox=-75.75%2C45.38%2C-75.65%2C45.45&amp;layer=mapnik"
-            loading="lazy"
-            sandbox="allow-scripts allow-same-origin"
-            width="640"
-            height="360">
-        </iframe>
-    </div>
+            <p>Ottawa is the inspiration behind all my work. Explore the
+               city using the map below.</p>
 
-    <p>
-        <a href="https://www.openstreetmap.org/#map=11/45.42/-75.70">
-            View the larger Ottawa map
-        </a>
-    </p>
-</section>
+            <div class="map-container">
+                <iframe
+                    title="Interactive map of Ottawa, Ontario"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-75.75%2C45.38%2C-75.65%2C45.45&amp;layer=mapnik"
+                    loading="lazy"
+                    sandbox="allow-scripts allow-same-origin"
+                    width="640"
+                    height="360">
+                </iframe>
+            </div>
 
-<!-- Frequently Asked Questions -->
+            <p>
+                <a href="https://www.openstreetmap.org/#map=11/45.42/-75.70">
+                    View the larger Ottawa map
+                </a>
+            </p>
+        </section>
 
-<section>
-    <h2>Frequently Asked Questions</h2>
+        <!-- Frequently Asked Questions Section -->
 
-    <details open>
-        <summary>What kind of projects do you work on?</summary>
+        <section>
+            <h2>Frequently Asked Questions</h2>
 
-        <p>I work on web design, photography, video editing,
-           and graphic design projects.</p>
+            <details open>
+                <summary>What kind of projects do you work on?</summary>
 
-        <details>
-            <summary>Do you also create website prototypes?</summary>
+                <p>I work on web design, photography, video editing,
+                   and graphic design projects.</p>
 
-            <p>Yes, I use Figma to create wireframes
-               and interactive website prototypes.</p>
-        </details>
-    </details>
+                <details>
+                    <summary>Do you also create website prototypes?</summary>
 
-    <details>
-        <summary>What software do you use?</summary>
+                    <p>Yes, I use Figma to create wireframes
+                       and interactive website prototypes.</p>
+                </details>
+            </details>
 
-        <p>I use Figma, Adobe Photoshop, Illustrator,
-           InDesign, and Premiere Pro for my projects.</p>
-    </details>
+            <details>
+                <summary>What software do you use?</summary>
 
-    <details>
-        <summary>Where can I learn more about your experience?</summary>
+                <p>I use Figma, Adobe Photoshop, Illustrator,
+                   InDesign, and Premiere Pro for my projects.</p>
+            </details>
 
-        <p>You can explore my education, technical skills,
-           and professional experience on my
-           <a href="resume.html">resume page</a>.</p>
-    </details>
+            <details>
+                <summary>Where can I learn more about your experience?</summary>
 
-    <details>
-        <summary>How can I contact you?</summary>
+                <p>You can explore my education, technical skills,
+                   and professional experience on my
+                   <a href="resume.html">resume page</a>.</p>
+            </details>
 
-        <p>You can reach me through the form on my
-           <a href="contact.html">contact page</a>.</p>
-    </details>
-</section>
+            <details>
+                <summary>How can I contact you?</summary>
 
-
-<p>Do you want to learn more about my creative journey?
-    <a href="about.html">Read about my background and interests</a>.
-</p>
-<p>Are you interested in working together?
-    <a href="contact.html">Contact me about a creative project</a>.
-</p>
-
-
+                <p>You can reach me through the form on my
+                   <a href="contact.html">contact page</a>.</p>
+            </details>
         </section>
 
     </main>
+
+    <!-- Footer -->
 
     <footer>
         <p>&copy; 2026 Brahim Design. All rights reserved.</p>
